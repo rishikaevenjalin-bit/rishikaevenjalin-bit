@@ -1,15 +1,16 @@
 <!-- ✨ Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Rishika%20Evenjalin%20Silva&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Analyst%20·%20ML%20and%20Generative%20AI%20·%20ACIM&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Rishika%20Evenjalin%20Silva&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Analyst%20·%20ML%20and%20Generative%20AI%20·%20CIM%20Qualified&descAlignY=58&descSize=18" />
 
 <div align="center">
 
 ### ✨ Turning messy data into clear decisions ✨
 
 🎓 **Final-year BSc (Hons) Data Science** · London Metropolitan University<br/>
-💼 **ACIM** · 📍 Sri Lanka 🇱🇰
+💼 **CIM Qualified** · 📍 Sri Lanka 🇱🇰
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white)](https://rishikasilva.vercel.app)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikaevenjalin@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rishika-evenjalin-silva-9352ab320/)
 
@@ -101,12 +102,12 @@ I learn by building, experimenting, breaking things, figuring out why they broke
 
 ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Streamlit Apps](https://img.shields.io/badge/Streamlit%20Apps-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 **⚙️ Tools & Workflow**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
